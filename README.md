@@ -23,7 +23,7 @@ Complete the short welcome screens, choose a daily goal (**5**, **10**, or **15 
 
 - **Home**: Shows your streak, today's goal ring, your next recommended concept, and your learning paths.
 - **Learn**: Browse all 7 learning paths and 63 concepts. Every concept includes a plain-language definition, why it matters, an analogy, an in-practice example, a common misconception, and related concepts.
-- **Quests**: Tap **Start quest** or **Practice** to read the short card and answer 5 questions with immediate explanations on every answer.
+- **Quests**: Tap **Start quest** on Home to read a short card, then answer 5 questions with an explanation after every answer. **Start practice** on a concept page skips the card, since the page already covers it, and goes straight to the questions.
 - **Review**: Collects concepts due for spaced-repetition review (1, 3, 7, and 14 days out) as they move from **New** → **Learning** → **Familiar** → **Mastered**.
 - **Progress**: Tracks your XP, level, current and longest streak, weekly activity, badges, and path completion.
 
