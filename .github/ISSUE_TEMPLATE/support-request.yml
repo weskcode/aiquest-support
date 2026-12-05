@@ -1,11 +1,10 @@
-name: Support Request
-description: Report a bug, curriculum typo, or question about AI Quest
-labels: ["support"]
+name: Support request
+description: Report a bug, a curriculum mistake, or a question about AI Quest
 body:
   - type: markdown
     attributes:
       value: |
-        GitHub issues are public. Do not include personal contact details or private files. For private inquiries, email **weskcode@duck.com**.
+        GitHub issues are public. Don't include personal details, private files, or exported progress files. To ask privately, email weskcode@duck.com.
   - type: dropdown
     id: topic
     attributes:
@@ -23,21 +22,21 @@ body:
     id: app-version
     attributes:
       label: AI Quest version
-      description: Found in Settings → About AI Quest
-      placeholder: e.g. 1.0.0
+      description: In AI Quest, open Settings > About AI Quest.
+      placeholder: e.g. 1.0.1
     validations:
       required: true
   - type: input
     id: ios-version
     attributes:
-      label: iOS version & iPhone model
-      placeholder: e.g. iOS 26.0, iPhone 16 Pro
+      label: iPhone model and iOS version
+      placeholder: e.g. iPhone 17, iOS 27.1
     validations:
       required: false
   - type: textarea
     id: details
     attributes:
       label: What happened?
-      description: Describe what you expected, what happened, and steps to reproduce.
+      description: What you expected, what happened, and the steps that lead to it. Add a screenshot if it helps.
     validations:
       required: true
