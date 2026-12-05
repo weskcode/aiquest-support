@@ -34,6 +34,8 @@ The app has four tabs:
 - Review collects concepts that are due again. A concept comes back after 1, 3, 7, and 14 days, and moves from New to Learning, Familiar, and Mastered.
 - Progress shows your XP, level, streaks, weekly activity, badges, and how far you are through each path.
 
+Settings opens from the gear button at the top of Home.
+
 A quest has 5 questions, with an explanation after every answer. Start quest on Home opens with a short reading card. Start practice on a concept page goes straight to the questions, because the page already covers that reading.
 
 ## Reminders
@@ -41,7 +43,7 @@ A quest has 5 questions, with an explanation after every answer. Start quest on 
 Reminders are optional. Your iPhone schedules them as local notifications, and no server sends them.
 
 - Turn the daily reminder on or off, and set its time, in Settings > Notifications.
-- When reviews are due the next day, AI Quest adds one review reminder 30 minutes after your daily reminder.
+- After you finish a quest, if reviews will be due the next day, AI Quest adds one review reminder 30 minutes after your daily reminder.
 
 If reminders don't arrive:
 
@@ -50,7 +52,7 @@ If reminders don't arrive:
 
 ## Home Screen widget
 
-Add AI Quest Progress from the widget gallery. The small widget shows your streak. The medium widget also shows today's minutes, your course progress, and what's next. Tap the widget to open AI Quest.
+Add AI Quest Progress from the widget gallery. The small widget shows your streak. The medium widget also shows today's minutes, your course progress, and either your reviews due or the next concept. Lock Screen widgets show your streak. Tap a widget to open AI Quest.
 
 The widget updates when you finish a quest or change a setting. iOS decides when widgets refresh, so if the widget looks out of date, open AI Quest.
 

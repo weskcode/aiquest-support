@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Ask privately by email
-    url: mailto:weskcode@duck.com
-    about: For questions you don't want to post in public.
+    url: https://github.com/weskcode/aiquest-support#get-help
+    about: The support guide lists the email address for private questions.
   - name: Privacy notice
     url: https://github.com/weskcode/aiquest-privacy
-    about: What AI Quest stores and what it never collects.
+    about: What AI Quest stores and what it doesn't collect.
